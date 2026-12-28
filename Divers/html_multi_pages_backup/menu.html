@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore tanjia marrakchia, mezze, sides, desserts and mint tea with prices in MAD at Dar Tanjia, Marrakech.">
+  <meta name="theme-color" content="#100e0d">
+  <title>Menu & Prices | Dar Tanjia</title>
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="../assets/images/hero-tanjia.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Dar Tanjia — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 4h8M9 4c0 2-3 3-3 7 0 4.4 2.7 8 6 8s6-3.6 6-8c0-4-3-5-3-7"/>
+            <path d="M7 11c3 1.4 7 1.4 10 0M12 2v2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Dar Tanjia</span>
+          <span class="brand-sub" data-i18n="brand.sub">MARRAKECH · TANJIA HOUSE</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html" data-nav="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-link" href="about.html" data-nav="about.html" data-i18n="nav.about">About</a>
+        <a class="nav-link" href="menu.html" data-nav="menu.html" data-i18n="nav.menu">Menu</a>
+        <a class="nav-link" href="gallery.html" data-nav="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a class="nav-link" href="reservation.html" data-nav="reservation.html" data-i18n="nav.reservation">Reservation</a>
+        <a class="nav-link" href="contact.html" data-nav="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch to Arabic">
+          <span class="is-current" lang="en">EN</span><span aria-hidden="true">/</span><span lang="ar">AR</span>
+          <span class="sr-only" id="lang-label">العربية</span>
+        </button>
+        <a class="btn btn--ember btn--sm" href="reservation.html" data-i18n="nav.book">Book a Table</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <a class="mobile-drawer__link" href="index.html" data-nav="index.html" data-i18n="nav.home">Home</a>
+      <a class="mobile-drawer__link" href="about.html" data-nav="about.html" data-i18n="nav.about">About</a>
+      <a class="mobile-drawer__link" href="menu.html" data-nav="menu.html" data-i18n="nav.menu">Menu</a>
+      <a class="mobile-drawer__link" href="gallery.html" data-nav="gallery.html" data-i18n="nav.gallery">Gallery</a>
+      <a class="mobile-drawer__link" href="reservation.html" data-nav="reservation.html" data-i18n="nav.reservation">Reservation</a>
+      <a class="mobile-drawer__link" href="contact.html" data-nav="contact.html" data-i18n="nav.contact">Contact</a>
+      <a class="btn btn--ember mobile-drawer__cta" href="reservation.html" data-i18n="nav.book">Book a Table</a>
+      <div class="mobile-drawer__meta" data-i18n="footer.hours">Daily 12:00 – 23:00 · Tanjia from 18:00</div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Page hero -->
+    <section class="hero hero--page">
+      <div class="hero__media" aria-hidden="true">
+        <img src="../assets/images/gallery-spices.webp" alt="" width="1200" height="900" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-i18n="page.menu.eyebrow">The Menu</p>
+        <h1 class="hero__title"><span class="line"><span data-i18n-html="page.menu.title">From the Clay Urn to <em>the Table</em></span></span></h1>
+        <p class="hero__lead" data-i18n="page.menu.lead">Tanjia, mezze, breads and sweets — prices in Moroccan dirhams (MAD). Every urn is made to order.</p>
+        <div class="actions"><a class="btn btn--ember" href="reservation.html"><span data-i18n="page.menu.cta">Reserve Your Tanjia</span><svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a></div>
+      </div>
+    </section>
+
+    <!-- Full menu -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="menu.eyebrow">Our Special Menu</p>
+          <h2 data-i18n-html="menu.title">Crafted Slowly, <em>Served Proudly</em></h2>
+          <p class="lead" data-i18n="menu.lead">Every dish begins with the urn — then unfolds into the full table of Marrakchi hospitality.</p>
+        </div>
+
+        <div data-tabs data-reveal>
+          <div class="tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab" type="button" role="tab" id="m-tab-tanjia" aria-controls="m-panel-tanjia" aria-selected="true" data-i18n="menu.tab.tanjia">Tanjia</button>
+            <button class="tab" type="button" role="tab" id="m-tab-mezze" aria-controls="m-panel-mezze" aria-selected="false" data-i18n="menu.tab.mezze">Mezze</button>
+            <button class="tab" type="button" role="tab" id="m-tab-sides" aria-controls="m-panel-sides" aria-selected="false" data-i18n="menu.tab.sides">Sides</button>
+            <button class="tab" type="button" role="tab" id="m-tab-desserts" aria-controls="m-panel-desserts" aria-selected="false" data-i18n="menu.tab.desserts">Desserts</button>
+            <button class="tab" type="button" role="tab" id="m-tab-drinks" aria-controls="m-panel-drinks" aria-selected="false" data-i18n="menu.tab.drinks">Drinks</button>
+          </div>
+
+          <div class="tab-panel is-active" role="tabpanel" id="m-panel-tanjia" aria-labelledby="m-tab-tanjia">
+            <div class="menu-grid">
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.lamb.name">Tanjia Marrakchia Classic</h3><span class="menu-item__tag" data-i18n="menu.tag.signature">Signature</span></div><p class="menu-item__desc" data-i18n="item.lamb.desc">Slow-braised lamb, saffron, preserved lemon, green olives, garlic and cumin in a sealed clay urn.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.9 · 128</div></div><div class="menu-item__price">240 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.couple.name">Tanjia for Two</h3><span class="menu-item__tag" data-i18n="menu.tag.share">For Two</span></div><p class="menu-item__desc" data-i18n="item.couple.desc">Our signature urn served with warm khobz, cumin, olives and mint tea for the table.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.9 · 94</div></div><div class="menu-item__price">460 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.beef.name">Tanjia of Beef &amp; Quince</h3></div><p class="menu-item__desc" data-i18n="item.beef.desc">Tender beef shoulder with spiced quince, smoked paprika and orange blossom.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.8 · 57</div></div><div class="menu-item__price">260 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.chicken.name">Tanjia of Free-Range Chicken</h3></div><p class="menu-item__desc" data-i18n="item.chicken.desc">Chicken, preserved lemon, saffron threads and green olives, finished with olive oil.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.8 · 61</div></div><div class="menu-item__price">210 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.veg.name">Tanjia of Seasonal Vegetables</h3><span class="menu-item__tag" data-i18n="menu.tag.veg">Vegetarian</span></div><p class="menu-item__desc" data-i18n="item.veg.desc">Roasted pumpkin, chickpeas, zucchini and saffron broth, sealed and slow-cooked in clay.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.7 · 43</div></div><div class="menu-item__price">175 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.kefta.name">Spiced Kefta &amp; Egg Tanjia</h3><span class="menu-item__tag" data-i18n="menu.tag.spicy">Spicy</span></div><p class="menu-item__desc" data-i18n="item.kefta.desc">Hand-rolled spiced beef kefta, slow-cooked with tomato, peppers and a soft egg.</p><div class="menu-item__rating"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l2.1 4.3 4.7.7-3.4 3.3.8 4.7L8 11.8 3.8 14l.8-4.7L1.2 6l4.7-.7z"/></svg> 4.8 · 39</div></div><div class="menu-item__price">195 <small data-i18n="menu.price">MAD</small></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="m-panel-mezze" aria-labelledby="m-tab-mezze" hidden>
+            <div class="menu-grid">
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.zaalouk.name">Zaalouk of Smoked Aubergine</h3><span class="menu-item__tag" data-i18n="menu.tag.veg">Vegetarian</span></div><p class="menu-item__desc" data-i18n="item.zaalouk.desc">Charred aubergine, tomato, garlic and cumin, finished with olive oil and parsley.</p></div><div class="menu-item__price">70 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.taktuka.name">Taktuka Bukhari</h3><span class="menu-item__tag" data-i18n="menu.tag.spicy">Spicy</span></div><p class="menu-item__desc" data-i18n="item.taktuka.desc">Warm spiced tomato and pepper compote, served with grilled khobz for scooping.</p></div><div class="menu-item__price">65 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.olives.name">Marinated Medina Olives</h3><span class="menu-item__tag" data-i18n="menu.tag.veg">Vegetarian</span></div><p class="menu-item__desc" data-i18n="item.olives.desc">Green olives with preserved lemon, chili, oregano and cold-pressed olive oil.</p></div><div class="menu-item__price">55 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.salad.name">Moroccan Orange &amp; Fennel</h3><span class="menu-item__tag" data-i18n="menu.tag.veg">Vegetarian</span></div><p class="menu-item__desc" data-i18n="item.salad.desc">Sweet orange, shaved fennel, orange blossom water and toasted almonds.</p></div><div class="menu-item__price">75 <small data-i18n="menu.price">MAD</small></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="m-panel-sides" aria-labelledby="m-tab-sides" hidden>
+            <div class="menu-grid">
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.bread.name">Wood-Fired Khobz</h3></div><p class="menu-item__desc" data-i18n="item.bread.desc">Round country bread baked to order, with cumin and olive oil for dipping.</p></div><div class="menu-item__price">25 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.couscous.name">Saffron Couscous</h3></div><p class="menu-item__desc" data-i18n="item.couscous.desc">Steamed semolina with saffron butter, raisins and toasted pine nuts.</p></div><div class="menu-item__price">85 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.rice.name">Spiced rice with Vermicelli</h3></div><p class="menu-item__desc" data-i18n="item.rice.desc">Fragrant rice, toasted vermicelli, cinnamon and orange peel.</p></div><div class="menu-item__price">75 <small data-i18n="menu.price">MAD</small></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="m-panel-desserts" aria-labelledby="m-tab-desserts" hidden>
+            <div class="menu-grid">
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.pastry.name">Chebakia &amp; Sesame Honey</h3></div><p class="menu-item__desc" data-i18n="item.pastry.desc">Crisp folded pastries glazed with orange-blossom honey and toasted sesame.</p></div><div class="menu-item__price">60 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.mloukhia.name">Mloukhia with Figs</h3></div><p class="menu-item__desc" data-i18n="item.mloukhia.desc">Silky fig and almond dessert scented with rose water and cinnamon.</p></div><div class="menu-item__price">75 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.cheesecake.name">Orange Blossom Cheesecake</h3></div><p class="menu-item__desc" data-i18n="item.cheesecake.desc">A modern Marrakchi note: creamy cheesecake, citrus compote and pistachio.</p></div><div class="menu-item__price">85 <small data-i18n="menu.price">MAD</small></div></article>
+            </div>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="m-panel-drinks" aria-labelledby="m-tab-drinks" hidden>
+            <div class="menu-grid">
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.tea.name">Traditional Mint Tea</h3><span class="menu-item__tag" data-i18n="menu.tag.signature">Signature</span></div><p class="menu-item__desc" data-i18n="item.tea.desc">Gunpowder green tea, fresh nana mint and sugar, poured high from a silver teapot.</p></div><div class="menu-item__price">40 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.teaShare.name">Mint Tea · Silver Pot</h3><span class="menu-item__tag" data-i18n="menu.tag.share">For Two</span></div><p class="menu-item__desc" data-i18n="item.teaShare.desc">Serves two to four with almond pastries.</p></div><div class="menu-item__price">95 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.orange.name">Fresh Orange Juice</h3></div><p class="menu-item__desc" data-i18n="item.orange.desc">Pressed to order from Marrakech groves, with a hint of cinnamon.</p></div><div class="menu-item__price">35 <small data-i18n="menu.price">MAD</small></div></article>
+              <article class="menu-item"><div class="menu-item__body"><div class="menu-item__top"><h3 class="menu-item__name" data-i18n="item.rose.name">Rose &amp; Cardamom Lemonade</h3></div><p class="menu-item__desc" data-i18n="item.rose.desc">House lemonade with Damask rose water and crushed cardamom.</p></div><div class="menu-item__price">45 <small data-i18n="menu.price">MAD</small></div></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ritual callout -->
+    <section class="section section--tight newsletter">
+      <div class="container newsletter__inner">
+        <div data-reveal="left">
+          <p class="eyebrow" data-i18n="menu.eyebrow">Our Special Menu</p>
+          <h2 data-i18n="page.menu.ritual.title">The Tanjia Ritual</h2>
+          <p class="lead" data-i18n="page.menu.ritual.text">Please reserve your tanjia at least 24 hours in advance. Each urn serves one or two guests and is cooked exclusively for your table in the hammam embers.</p>
+        </div>
+        <div data-reveal="right">
+          <a class="btn btn--ember" href="reservation.html"><span data-i18n="page.menu.cta">Reserve Your Tanjia</span><svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">  
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <a class="brand" href="index.html" aria-label="Dar Tanjia — Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8M9 4c0 2-3 3-3 7 0 4.4 2.7 8 6 8s6-3.6 6-8c0-4-3-5-3-7"/><path d="M7 11c3 1.4 7 1.4 10 0M12 2v2"/></svg>
+            </span>
+            <span class="brand-text"><span class="brand-name">Dar Tanjia</span><span class="brand-sub" data-i18n="brand.sub">MARRAKECH · TANJIA HOUSE</span></span>
+          </a>
+          <p data-i18n="footer.about">A Marrakchi tanjia house devoted to clay, embers and six hours of patience. Slow food, warm hospitality, unforgettable evenings.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.links">Quick Links</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="menu.html" data-i18n="nav.menu">Menu</a></li>
+            <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+            <li><a href="reservation.html" data-i18n="nav.reservation">Reservation</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.visit">Visit Us</h4>
+          <p data-i18n="footer.address">14 Derb El Hammam, Mouassine, Medina, Marrakech</p>
+          <p style="margin-block-start:.8rem" data-i18n="footer.hours">Daily 12:00 – 23:00 · Tanjia from 18:00</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact">Contact</h4>
+          <p><a href="tel:+212524000000" dir="ltr">+212 5 24 00 00 00</a></p>
+          <p style="margin-block-start:.8rem"><a href="mailto:hello@dartanjia.example">hello@dartanjia.example</a></p>
+          <div class="footer-socials" style="margin-block-start:1.25rem">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Tripadvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><circle cx="6" cy="10" r="2"/><circle cx="18" cy="10" r="2"/><path d="M7.6 11.5 10 13.2M16.4 11.5 14 13.2"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Dar Tanjia. All rights reserved.</span>
+        <span><a href="contact.html" data-i18n="footer.privacy">Privacy Policy</a> · <a href="contact.html" data-i18n="footer.terms">Terms &amp; Conditions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery image">
+    <button class="lightbox__close" type="button" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l12 12M15 3L3 15"/></svg></button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 10H4m5-5-5 5 5 5"/></svg></button>
+    <div>
+      <img class="lightbox__img" alt="">
+      <p class="lightbox__caption"></p>
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Next"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></button>
+  </div>
+
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
