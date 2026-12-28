@@ -250,6 +250,8 @@ window.DT_I18N = {
     "page.contact.formSub": "We usually reply within one business day.",
     "page.contact.mapTitle": "Dar Tanjia · Mouassine",
     "page.contact.mapSub": "14 Derb El Hammam, Medina, Marrakech — a short walk from the Mouassine fountain.",
+    "page.contact.mapAria": "Map showing Dar Tanjia in Mouassine, Medina, Marrakech",
+    "page.contact.directions": "Get Directions",
     "page.contact.submit": "Send Message",
 
     "form.name": "Full Name",
@@ -525,6 +527,8 @@ window.DT_I18N = {
     "page.contact.formSub": "نردّ عادةً خلال يوم عمل واحد.",
     "page.contact.mapTitle": "دار الطنجية · المواسين",
     "page.contact.mapSub": "١٤ درب الحمّام، المدينة العتيقة، مراكش — على بُعد خطوات من نافورة المواسين.",
+    "page.contact.mapAria": "خريطة موقع دار الطنجية في المواسين، المدينة العتيقة، مراكش",
+    "page.contact.directions": "الاتجاهات على الخريطة",
     "page.contact.submit": "إرسال الرسالة",
 
     "form.name": "الاسم الكامل",

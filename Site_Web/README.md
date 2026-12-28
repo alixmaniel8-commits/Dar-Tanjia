@@ -28,12 +28,12 @@ Navigation switches between six views in the same document using URL hashes (`#h
 | `#menu` | Full menu with 5 filterable categories and prices in MAD |
 | `#gallery` | Filterable masonry gallery with keyboard-accessible lightbox |
 | `#reservation` | Interactive booking form with date/time/guests/tanjia pre-order + confirmation reference |
-| `#contact` | Contact details, location panel, inquiry form |
+| `#contact` | Contact details, interactive Google Maps embed + directions link, inquiry form |
 
 ## Design & performance notes
 
 - **Palette:** charred near-black `#100e0d`, warm ivory `#f6f1e9`, saffron ember `#f2681c`, muted gold `#d8a96e` — echoing the reference's dark luxury and burnt-orange accent.
-- **Typography:** self-hosted WOFF2 subsets of Cormorant Garamond, DM Sans, Amiri, and Tajawal. Zero external requests at runtime.
+- **Typography:** self-hosted WOFF2 subsets of Cormorant Garamond, DM Sans, Amiri, and Tajawal. All styles, scripts, fonts, and photographs are self-hosted; the only external request is the lazy-loaded Google Maps embed on the Contact view (with a directions link as fallback).
 - **Animations:** GPU-friendly `transform`/`opacity` only — staggered scroll reveals via `IntersectionObserver`, hero entrance + gentle parallax, animated counters, tab crossfades, marquee, image zooms. All animations are disabled automatically for `prefers-reduced-motion: reduce` and parallax is limited to fine pointers.
 - **Bilingual & RTL:** the `EN / AR` toggle switches all copy, `<html lang dir>`, localized numerals, and layout direction (CSS logical properties). Choice is remembered in `localStorage`.
 - **Accessibility:** skip link, semantic landmarks, ARIA tablists, keyboard-navigable lightbox, inline form validation with error messages, focus-visible outlines.
@@ -56,6 +56,6 @@ This static architecture keeps build and hosting costs near zero while deliverin
 - Design & front-end development (6 views in one document, bilingual EN/AR, animations, forms, lightbox): primary scope
 - Custom photography shoot (recommended upgrade over stock placeholders)
 - Domain + static hosting / CDN: ~$100–200 / year
-- Optional later additions: booking-engine integration, CMS for menu edits, WhatsApp concierge, map embed, analytics
+- Optional later additions: booking-engine integration, CMS for menu edits, WhatsApp concierge, analytics
 
 There are no recurring software licenses or platform fees.

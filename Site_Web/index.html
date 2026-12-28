@@ -892,11 +892,19 @@
             <div class="info-row"><div class="info-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h3 data-i18n="page.reservation.info1.title">Tanjia Service</h3><p data-i18n="footer.hours">Daily 12:00 – 23:00 · Tanjia from 18:00</p></div></div>
             <div class="info-row"><div class="info-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h16v14H4zM4 6l8 6 8-6"/></svg></div><div><h3 data-i18n="footer.contact">Contact</h3><p><a href="tel:+212524000000" dir="ltr">+212 5 24 00 00 00</a><br><a href="mailto:hello@dartanjia.example">hello@dartanjia.example</a></p></div></div>
           </div>
-          <div class="map-placeholder" style="margin-block-start:2.5rem">
-            <div>
-              <div class="map-placeholder__pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-              <strong data-i18n="page.contact.mapTitle">Dar Tanjia · Mouassine</strong>
-              <span data-i18n="page.contact.mapSub">14 Derb El Hammam, Medina, Marrakech — a short walk from the Mouassine fountain.</span>
+          <div class="map-card" style="margin-block-start:2.5rem">
+            <div class="map-card__canvas">
+              <iframe class="map-card__frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map showing Dar Tanjia in Mouassine, Medina, Marrakech" data-i18n-aria="page.contact.mapAria" src="https://www.google.com/maps?q=Mouassine%2C+Medina%2C+Marrakech&amp;z=15&amp;output=embed"></iframe>
+            </div>
+            <div class="map-card__footer">
+              <div class="map-card__meta">
+                <strong data-i18n="page.contact.mapTitle">Dar Tanjia · Mouassine</strong>
+                <span data-i18n="page.contact.mapSub">14 Derb El Hammam, Medina, Marrakech — a short walk from the Mouassine fountain.</span>
+              </div>
+              <a class="btn btn--ember btn--sm map-card__cta" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mouassine%2C+Medina%2C+Marrakech" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="page.contact.directions">Get Directions</span>
+                <svg class="arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg>
+              </a>
             </div>
           </div>
         </div>
@@ -931,7 +939,7 @@
         </div>
         <div class="footer-col">
           <h4 data-i18n="footer.visit">Visit Us</h4>
-          <p data-i18n="footer.address">14 Derb El Hammam, Mouassine, Medina, Marrakech</p>
+          <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Mouassine%2C+Medina%2C+Marrakech" target="_blank" rel="noopener noreferrer" data-i18n="footer.address">14 Derb El Hammam, Mouassine, Medina, Marrakech</a></p>
           <p style="margin-block-start:.8rem" data-i18n="footer.hours">Daily 12:00 – 23:00 · Tanjia from 18:00</p>
         </div>
         <div class="footer-col">

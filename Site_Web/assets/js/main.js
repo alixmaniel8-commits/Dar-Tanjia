@@ -43,7 +43,10 @@
     });
     $$("[data-i18n-aria]").forEach((el) => {
       const value = t(el.dataset.i18nAria);
-      if (value) el.setAttribute("aria-label", value);
+      if (value) {
+        el.setAttribute("aria-label", value);
+        if (el.tagName === "IFRAME") el.title = value;
+      }
     });
 
     const toggle = $("#lang-toggle");
